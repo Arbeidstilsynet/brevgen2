@@ -19,7 +19,12 @@ RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --frozen-lockfile
 
 COPY apps/preview-web ./apps/preview-web
 COPY packages/ ./packages
-RUN pnpm --filter preview-web build
+# Optional build secret keeps Server Action IDs stable across deploys; falls back to a random key locally.
+RUN --mount=type=secret,id=NEXT_SERVER_ACTIONS_ENCRYPTION_KEY \
+    if [ -s /run/secrets/NEXT_SERVER_ACTIONS_ENCRYPTION_KEY ]; then \
+      export NEXT_SERVER_ACTIONS_ENCRYPTION_KEY="$(cat /run/secrets/NEXT_SERVER_ACTIONS_ENCRYPTION_KEY)"; \
+    fi && \
+    pnpm --filter preview-web build
 
 
 # Production image, copy all the files and run next
