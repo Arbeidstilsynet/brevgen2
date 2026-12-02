@@ -188,6 +188,8 @@ jobs:
           image_suffix: web
           docker_context: "."
           dockerfile: "./apps/preview-web/Dockerfile"
+          build_secrets: |
+            NEXT_SERVER_ACTIONS_ENCRYPTION_KEY=${{ secrets.NEXT_SERVER_ACTIONS_ENCRYPTION_KEY }}
 
   deploy_api_dev:
     needs: [check_changes, build_api]
