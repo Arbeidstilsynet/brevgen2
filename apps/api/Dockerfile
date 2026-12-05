@@ -31,7 +31,7 @@ FROM node:26-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc1
 # For available Chromium versions in the distro, see https://repology.org/project/chromium/versions
 # Chromium versions changes should be matched with Puppeteer version from https://pptr.dev/supported-browsers
 # renovate: datasource=repology depName=alpine_3_24/chromium versioning=loose
-ARG CHROMIUM_VERSION="158.0.8127.36-r0"
+ARG CHROMIUM_VERSION="158.0.8127.107-r0"
 # renovate: datasource=repology depName=alpine_3_24/fontconfig versioning=loose
 ARG FONTCONFIG_VERSION="2.17.1-r1"
 
