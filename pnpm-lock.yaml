@@ -270,8 +270,8 @@ importers:
         specifier: 13.2.0
         version: 13.2.0
       puppeteer-core:
-        specifier: 26.2.0
-        version: 26.2.0
+        specifier: 26.3.0
+        version: 26.3.0
       sanitize-html:
         specifier: 2.19.0
         version: 2.19.0
@@ -295,8 +295,8 @@ importers:
         specifier: 0.16.0
         version: 0.16.0
       puppeteer:
-        specifier: 26.2.0
-        version: 26.2.0
+        specifier: 26.3.0
+        version: 26.3.0
       testcontainers:
         specifier: 12.2.3
         version: 12.2.3(bare-buffer@3.7.4)
@@ -458,8 +458,8 @@ importers:
         version: 4.6.7
     devDependencies:
       puppeteer-core:
-        specifier: 26.2.0
-        version: 26.2.0
+        specifier: 26.3.0
+        version: 26.3.0
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -3540,12 +3540,12 @@ packages:
   pump@3.0.4:
     resolution: {integrity: sha512-VS7sjc6KR7e1ukRFhQSY5LM2uBWAUPiOPa/A3mkKmiMwSmRFUITt0xuj+/lesgnCv+dPIEYlkzrcyXgquIHMcA==}
 
-  puppeteer-core@26.2.0:
-    resolution: {integrity: sha512-MZeTcd4GyhaKvARtB5evhyVeqnHiGa8Y5X5T98DBJvAA6T2iVr+vDkt5j0PdUi/5m9WZYTspmKbvSkp4jH9d9Q==}
+  puppeteer-core@26.3.0:
+    resolution: {integrity: sha512-FUwJEAhsIpKZQ6OMI6TkoxLUqbBaxIb7wHgiZ4hmL5efv6IQY56NiIf7m3YWRvdoVn0KeTWXEGJQEnEreSo/ig==}
     engines: {node: '>=22.12.0'}
 
-  puppeteer@26.2.0:
-    resolution: {integrity: sha512-s5cAuGAVdCHwvEEnBnK4mlqLB+PJ1YJrNbjZt9Krq9fQTF8/jYy4VPpOH/pCxjm8OFnl3zcLQxwF/SmeoGEHjw==}
+  puppeteer@26.3.0:
+    resolution: {integrity: sha512-iWNC3uTws+gbfsUpPvS2CYWCamdHxCDvGZwZPMLpHzF7a4EgfiY9wYJPmvCQ/pVv3tUw9lTuiHHWSd3vQvMVMw==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -6845,7 +6845,7 @@ snapshots:
       end-of-stream: 1.4.5
       once: 1.4.0
 
-  puppeteer-core@26.2.0:
+  puppeteer-core@26.3.0:
     dependencies:
       '@puppeteer/browsers': 3.3.3
       chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1756183)
@@ -6859,13 +6859,13 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  puppeteer@26.2.0:
+  puppeteer@26.3.0:
     dependencies:
       '@puppeteer/browsers': 3.3.3
       chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1756183)
       devtools-protocol: 0.0.1756183
       lilconfig: 3.1.5
-      puppeteer-core: 26.2.0
+      puppeteer-core: 26.3.0
       typed-query-selector: 2.12.4
     transitivePeerDependencies:
       - bufferutil
